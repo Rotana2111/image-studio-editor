@@ -1,0 +1,37 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# PyInstaller build artifacts & local output
+build/
+dist/
+*.egg-info/
+
+# Local user data, caches, logs & credentials (NEVER commit API keys or private data!)
+AIImageStudio/
+studio_data/
+sample_output/
+Settings/
+*.db
+*.db-wal
+*.db-shm
+*.log
+generative_backend.json
+.env
+
+# Large optional AI weights (download on demand via AI Model Manager)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+models/
+assets/models/u2net.onnx
+assets/models/isnet-general-use.onnx
+assets/models/lama_fp32.onnx
+assets/models/realesrgan_x4.onnx
